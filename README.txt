@@ -1,0 +1,1 @@
+SENTRA Technologies website presentation\n\nOpen index.html in a browser to preview. Upload the entire folder contents to a static hosting provider (for example, Netlify) to publish. The SENTRA AI buttons link to https://sentraai-poi1.netlify.app/\n
